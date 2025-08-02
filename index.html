@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maze Game</title>
+    <script type="module" crossorigin src="/assets/index-Dqsfw953.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BqYLhwB4.css">
+  </head>
+  <body>
+    <!-- Game Timer (shown during gameplay) -->
+    <div id="game-timer" class="game-ui">
+      <div class="timer-display">
+        <span class="timer-label">TIME:</span>
+        <span id="timer-value">30</span>
+      </div>
+    </div>
+
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="fullscreen-overlay">
+      <div class="intro-content">
+        <h1 id="name">The Memory Maze</h1>
+        <p id="description">You will be given 15 seconds to memorize a maze. You will then have a certain amount of time to get through that maze.</p>
+        <p id="high-score">Current High Score: </p>
+        <button id="start-game-btn" class="start-button">Click to Start Game</button>
+      </div>
+    </div>
+
+    <!-- Countdown Screen -->
+    <div id="countdown-screen" class="fullscreen-overlay" style="display: none;">
+      <div class="countdown-content">
+
+        <div id="countdown-number">3</div>
+        <p>Get ready!</p>
+        <p>(or Space to skip)</p>
+      </div>
+      <canvas id="mazeCanvas"></canvas>
+
+    </div>
+
+    <div id="container">
+
+    </div>
+    <canvas id="threeCanvas"></canvas>
+
+  </body>
+</html>
